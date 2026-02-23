@@ -1,0 +1,10 @@
+
+import React from 'react'
+
+export default function Video() {
+  return (
+    <div className='h-full w-full'>
+      <video className='h-full w-full object-cover'autoPlay loop muted src="/video.mp4"></video>
+    </div>
+  )
+}
